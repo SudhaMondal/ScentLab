@@ -5356,3 +5356,16 @@ footer > * {
     z-index: 160;
   }
 }
+
+
+/* Keep ingredient image credits and their lightbox source link tappable */
+@media (max-width: 900px) {
+  .ingredient-photo-credit a,
+  .ingredient-lightbox > a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    padding-top: 6px;
+    padding-bottom: 6px;
+  }
+}
