@@ -5344,3 +5344,15 @@ footer > * {
     min-height: 44px;
   }
 }
+
+
+/* MODAL STACKING — mobile sticky navigation must never cover dialog controls */
+@media (max-width: 900px) {
+  .overlay {
+    z-index: 140;
+  }
+
+  .ingredient-lightbox-overlay {
+    z-index: 160;
+  }
+}
