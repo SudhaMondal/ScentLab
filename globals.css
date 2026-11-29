@@ -5312,3 +5312,35 @@ footer > * {
     line-height: 1.2;
   }
 }
+
+
+/* FORM AND MUSIC CONTROLS — Android-friendly sizing through tablet widths */
+@media (max-width: 900px) {
+  .nav-actions .music-toggle {
+    min-height: 44px;
+  }
+
+  .small-modal input,
+  .small-modal select,
+  .small-modal textarea,
+  .detail-modal input,
+  .detail-modal select,
+  .detail-modal textarea,
+  .create-modal form input,
+  .create-modal form select,
+  .create-modal form textarea,
+  .notebook-template-panel select {
+    font-size: 16px;
+    min-height: 44px;
+  }
+
+  .small-modal .switch,
+  .small-modal .close,
+  .detail-modal .close,
+  .ingredient-lightbox-close,
+  .heart,
+  .ingredient-image-button {
+    min-width: 44px;
+    min-height: 44px;
+  }
+}
