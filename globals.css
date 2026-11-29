@@ -5233,3 +5233,82 @@ footer > * {
     padding-right: 18px;
   }
 }
+
+
+/* ANDROID RESPONSIVE QA — keep hero copy visible and touch controls usable */
+@media (max-width: 900px) {
+  /* Earlier centering used translateX(-50%) while mobile also set left:13px,
+     pushing the hero label beyond the left edge on phones. */
+  .hero-art > .hero-label {
+    left: 14px;
+    right: 14px;
+    width: auto;
+    max-width: none;
+    transform: none;
+    box-sizing: border-box;
+    text-align: center;
+    white-space: normal;
+  }
+
+  .hero-art > .hero-label small {
+    display: block;
+    white-space: normal;
+  }
+
+  .nav nav a,
+  .nav-actions .plain,
+  .nav-actions .pixel-btn,
+  .hero-actions .plain,
+  .filters button,
+  .hotbar a,
+  .hotbar button,
+  .recipe-card .recipe-name,
+  .ingredient-image-button {
+    min-height: 44px;
+  }
+
+  .nav nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .nav-actions .plain,
+  .nav-actions .pixel-btn,
+  .hero-actions .plain {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .filters button {
+    min-width: 44px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+  }
+
+  .recipe-card .recipe-name {
+    display: flex;
+    align-items: center;
+    padding-top: 6px;
+    padding-bottom: 6px;
+    line-height: 1.25;
+  }
+
+  .hotbar a,
+  .hotbar button {
+    flex: 1 1 0;
+    min-width: 44px;
+    justify-content: center;
+    box-sizing: border-box;
+    padding: 8px 10px;
+  }
+
+  .hotbar small {
+    line-height: 1.2;
+  }
+}
