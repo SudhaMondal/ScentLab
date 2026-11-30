@@ -5470,3 +5470,113 @@ footer > * {
 @media (prefers-reduced-motion: reduce) {
   .community-art > span { animation: none; }
 }
+
+
+/* SCENTLAB FOOTER — one calm, aligned editorial lockup */
+.site-footer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 13px;
+  padding: 38px max(6%, calc((100% - 1120px) / 2)) 42px;
+  text-align: center;
+}
+.site-footer > .logo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  width: auto;
+  line-height: 1.25;
+  text-align: center;
+}
+.site-footer > .logo small {
+  display: block;
+  margin: 2px 0 0;
+  line-height: 1.5;
+  letter-spacing: 1.6px;
+}
+.site-footer .footer-motto {
+  width: min(100%, 560px);
+  margin: 0;
+  padding: 0;
+  font: 13px/1.7 var(--serif);
+  letter-spacing: .15px;
+  text-align: center;
+  color: #f1e9f2;
+  overflow-wrap: anywhere;
+}
+.site-footer .footer-credits {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: wrap;
+  column-gap: 12px;
+  row-gap: 7px;
+  width: min(100%, 900px);
+  margin-top: 3px;
+  text-align: center;
+}
+.site-footer .footer-credits small {
+  display: inline;
+  width: auto;
+  max-width: 100%;
+  margin: 0;
+  font: 9px/1.7 var(--mono);
+  letter-spacing: .45px;
+  color: #e9dff1;
+  overflow-wrap: anywhere;
+}
+.site-footer .footer-credits a {
+  color: #ffe1b5;
+  text-decoration: underline;
+  text-decoration-color: rgba(255,225,181,.55);
+  text-underline-offset: 3px;
+}
+.site-footer .footer-credit-divider {
+  color: #d6b8d9;
+  font-size: 10px;
+  line-height: 1;
+}
+.site-footer .footer-license {
+  display: inline-block;
+  margin-left: 7px;
+  color: #d8c7e0;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .site-footer {
+    align-items: center;
+    gap: 12px;
+    padding: 30px 18px calc(96px + env(safe-area-inset-bottom));
+    text-align: center;
+  }
+  .site-footer > .logo {
+    align-items: center;
+    width: auto;
+    text-align: center;
+  }
+  .site-footer .footer-motto {
+    width: min(100%, 360px);
+    font-size: 13px;
+    line-height: 1.65;
+    text-align: center;
+  }
+  .site-footer .footer-credits {
+    flex-direction: column;
+    gap: 5px;
+    width: 100%;
+    margin-top: 2px;
+  }
+  .site-footer .footer-credit-divider { display: none; }
+  .site-footer .footer-credits small {
+    display: block;
+    width: 100%;
+    line-height: 1.65;
+    text-align: center;
+  }
+  .site-footer .footer-license {
+    margin-left: 5px;
+  }
+}
