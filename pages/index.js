@@ -1378,7 +1378,7 @@ export default function Home() {
         <header className="nav">
           <a className="logo" href="#">
             ✿ SCENT<span>LAB</span>
-            <small>THE PERFUMER'S NOTEBOOK</small>
+            <small>A NOTEBOOK FOR THE SCENT-CURIOUS</small>
           </a>
 
           <nav>
@@ -1429,36 +1429,35 @@ export default function Home() {
           <section className="hero">
             <div className="hero-copy">
               <div className="eyebrow">
-                ✧ A LITTLE CABINET OF SCENTED CURIOSITIES
+                ✧ A SMALL CABINET OF SCENTED CURIOSITIES
               </div>
 
               <h1>
-                Make a scent.<br />
-                <em>Make a story.</em>
+                Compose a scent.<br />
+                <em>Give it a story.</em>
               </h1>
 
               <p>
-                Step into a tiny pixel universe inspired by old perfume
-                houses, botanical notebooks and curious makers. Discover
-                fragrance recipes, explore beautiful notes, and compose
-                a little something of your own.
+                Enter a little world of perfumery, where botanical field notes meet
+                the charm of a vintage scent house. Explore thoughtful formulas,
+                follow fragrant ideas, and leave a signature of your own.
               </p>
 
               <div className="hero-actions">
                 <a className="pixel-btn" href="#explore">
-                  Browse the library ↗
+                  Explore the collection ↗
                 </a>
 
                 <button
                   className="plain"
                   onClick={() => setCreateOpen(true)}
                 >
-                  ＋ Compose a formula
+                  ＋ Begin a formula
                 </button>
               </div>
 
               <div className="micro-stats">
-                ✿ BOTANICAL STUDIES　 ·　 FORMULAS & FIELD NOTES　 ·　 MADE TO DISCOVER
+                ✿ BOTANICAL STUDIES　 ·　 PERFUME FORMULAS　 ·　 NOTES WORTH KEEPING
               </div>
             </div>
 
@@ -1491,19 +1490,19 @@ export default function Home() {
                 <div>
                   <small>01 / THE RECIPE ARCHIVE</small>
                   <h2>
-                    Find your <em>next obsession.</em>
+                    Find a scent <em>to fall for.</em>
                   </h2>
-                  <p>Collected notes, curious formulas and fragrant little stories.</p>
+                  <p>A growing collection of scent studies, considered formulas and the stories behind them.</p>
                 </div>
 
                 <strong>
                   {recipes.length.toString().padStart(2, "0")}
-                  <small>ENTRIES IN THE ARCHIVE</small>
+                  <small>FORMULAS IN THE COLLECTION</small>
                 </strong>
               </div>
 
               <div className="library-rule">
-                <span>THE SCENT INDEX</span>
+                <span>THE PERFUMER'S INDEX</span>
                 <span>VOL. I · 2026</span>
               </div>
             </div>
@@ -1512,7 +1511,7 @@ export default function Home() {
               <input
                 value={search}
                 onChange={e => setSearch(e.target.value)}
-                placeholder="⌕  Search notes, moods, ingredients..."
+                placeholder="⌕  Search by scent, note or mood..."
               />
 
               <button
@@ -1544,9 +1543,9 @@ export default function Home() {
             <section className="scent-family-guide" aria-labelledby="scent-family-title">
               <div className="scent-guide-heading">
                 <div>
-                  <small>THE PERFUMER'S MAP</small>
-                  <h3 id="scent-family-title">Core scent families <em>& subfamilies</em></h3>
-                  <p>Explore the four broad families and the scent styles that sit within or between them.</p>
+                  <small>A MAP OF SCENT</small>
+                  <h3 id="scent-family-title">The language of <em>fragrance families</em></h3>
+                  <p>Explore four broad fragrance families and the styles that branch from, or sit between, them.</p>
                 </div>
                 <span className="scent-guide-stamp">SCENT<br/>ATLAS</span>
               </div>
@@ -1755,24 +1754,24 @@ export default function Home() {
             </div>
 
             <div>
-              <small>FROM ONE SCENT MAKER TO ANOTHER</small>
+              <small>A NOTE FROM ONE MAKER TO ANOTHER</small>
 
               <h2>
-                A good formula<br />
-                deserves <em>a little story.</em>
+                Every good formula<br />
+                holds <em>a little story.</em>
               </h2>
 
               <p>
-                Keep your favourite blends close, share the experiments
-                you are proud of, and leave a kind note for another maker.
-                The library is lovelier when we build it together.
+                Keep the blends you love close. Share the experiments that taught
+                you something, and leave a thoughtful note for a fellow maker.
+                A library becomes something special when it is made together.
               </p>
 
               <button
                 className="pixel-btn"
                 onClick={() => user ? setCreateOpen(true) : setAuthOpen(true)}
               >
-                Visit the makers' corner ↗
+                Step into the makers' corner ↗
               </button>
             </div>
           </section>
@@ -1784,8 +1783,8 @@ export default function Home() {
             <small>THE PERFUMER'S NOTEBOOK</small>
           </a>
 
-          <p>Made of notes, pixels & a little imagination.</p>
-          <small>© SCENTLAB 2026</small>
+          <p>A notebook of fragrant ideas, made with notes, pixels and imagination.</p>
+          <small>© SCENTLAB · 2026</small>
           <small>Moonlight Sonata score: <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276" target="_blank" rel="noreferrer">Stewart Holmes / Mutopia Project</a> · CC BY-SA 2.5.</small>
         </footer>
 
@@ -1997,7 +1996,7 @@ export default function Home() {
                 </div>
 
                 <div className="comments">
-                  <h3>Little notes from the community</h3>
+                  <h3>Notes from fellow makers</h3>
 
                   {comments.map(item => (
                     <p key={item.id}>
@@ -2009,7 +2008,7 @@ export default function Home() {
 
                   {!comments.length && (
                     <small className="muted">
-                      No comments yet. Be the first to leave a note.
+                      No notes here just yet. Leave the first little word.
                     </small>
                   )}
 
@@ -2018,7 +2017,7 @@ export default function Home() {
                       <input
                         value={comment}
                         onChange={e => setComment(e.target.value)}
-                        placeholder="Leave a kind note…"
+                        placeholder="Leave a thoughtful note…"
                       />
                       <button>Post ↗</button>
                     </form>
@@ -2044,7 +2043,7 @@ export default function Home() {
                 ×
               </button>
 
-              <small>WELCOME TO YOUR LITTLE LAB</small>
+              <small>WELCOME TO YOUR SCENT NOTEBOOK</small>
 
               <h2>
                 {authMode === "signup"
@@ -2053,7 +2052,7 @@ export default function Home() {
               </h2>
 
               <p>
-                Save your favourite formulas and share your own experiments.
+                Keep your favourite formulas close and share your own scent studies.
               </p>
 
               <form onSubmit={handleAuth}>
@@ -2124,18 +2123,18 @@ export default function Home() {
               <small>THE PERFUMER'S NOTEBOOK</small>
 
               <h2>
-                Make a little <em>magic.</em>
+                Put an idea <em>into the bottle.</em>
               </h2>
 
               <p>
-                Write down your formula and send it into the ScentLab library.
+                Record your formula and add your work to the ScentLab collection.
               </p>
 
               <form onSubmit={publishRecipe}>
                 <div className="notebook-template-panel">
                   <div>
-                    <strong>Choose your starting point</strong>
-                    <small>Load a guided formula sketch, then edit every field to make it your own.</small>
+                    <strong>Choose a place to begin</strong>
+                    <small>Start with a guided formula draft, then shape every detail into your own.</small>
                   </div>
                   <label>
                     Formula template
@@ -2187,7 +2186,7 @@ export default function Home() {
                 </label>
 
                 <label>
-                  The mood
+                  The feeling
                   <input
                     value={form.mood}
                     onChange={e =>
@@ -2223,7 +2222,7 @@ export default function Home() {
                 </label>
 
                 <label>
-                  Preparation method
+                  The method
                   <small>Write each making step on a separate line, in the order it should be performed.</small>
                   <textarea
                     rows="7"
@@ -2237,7 +2236,7 @@ export default function Home() {
                 </label>
 
                 <button className="pixel-btn full">
-                  Publish recipe ↗
+                  Add to the collection ↗
                 </button>
               </form>
 
