@@ -37,43 +37,43 @@ export default function PerfumeDiscovery() {
     <section className="discovery section" id="discover">
       <div className="discovery-heading">
         <div>
-          <small>02 / THE PERFUME FIELD GUIDE</small>
-          <h2>Curiosity, <em>bottled.</em></h2>
-          <p>Look beyond the archive. Search the wider fragrance world for perfumes, notes, reviews and scent stories.</p>
+          <small>02 / BEYOND THE COLLECTION</small>
+          <h2>A world of scent, <em>within reach.</em></h2>
+          <p>Step beyond our collection. Explore perfumes, discover unfamiliar notes, and find reviews and stories from across the fragrance world.</p>
         </div>
-        <span className="discovery-stamp">LIVE<br />FIND</span>
+        <span className="discovery-stamp">SCENT<br />SEARCH</span>
       </div>
 
       <form className="discovery-form" onSubmit={handleSearch}>
-        <label className="sr-only" htmlFor="perfume-discovery-query">Search perfumes and fragrance notes</label>
+        <label className="sr-only" htmlFor="perfume-discovery-query">Search perfumes and scent notes</label>
         <input
           id="perfume-discovery-query"
           type="search"
           value={query}
           onChange={event => setQuery(event.target.value)}
-          placeholder="Try “rose oud”, “clean musk” or a perfume name..."
+          placeholder="Try “rose oud”, “soft musk” or the name of a perfume..."
           minLength={2}
           maxLength={120}
           required
         />
         <button className="pixel-btn" type="submit" disabled={loading || query.trim().length < 2}>
-          {loading ? "Searching..." : "Find scents ↗"}
+          {loading ? "Searching..." : "Explore results ↗"}
         </button>
       </form>
 
-      <p className="discovery-note">Search results link to independent websites. ScentLab does not endorse or verify every review.</p>
+      <p className="discovery-note">Results lead to independent websites. Their reviews and opinions belong to their respective publishers; ScentLab does not independently verify or endorse them.</p>
 
-      {loading && <p className="discovery-status" role="status">✧ Turning the pages of the fragrance world...</p>}
+      {loading && <p className="discovery-status" role="status">✧ Gathering notes from across the fragrance world...</p>}
       {error && <p className="discovery-error" role="alert">{error}</p>}
       {!loading && !error && searched && results.length === 0 && (
-        <p className="discovery-status">No results this time. Try a perfume name, house or scent note.</p>
+        <p className="discovery-status">Nothing found on this page. Try another perfume, fragrance house or scent note.</p>
       )}
 
       {results.length > 0 && (
         <div className="discovery-results" aria-live="polite">
           {results.map((result, index) => (
             <article className="discovery-result" key={result.url}>
-              <small>FIELD NOTE / {String(index + 1).padStart(2, "0")} · {result.domain}</small>
+              <small>FIELD NOTES / {String(index + 1).padStart(2, "0")} · {result.domain}</small>
               <h3><a href={result.url} target="_blank" rel="noopener noreferrer">{result.title} ↗</a></h3>
               <p>{result.snippet}</p>
             </article>
