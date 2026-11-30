@@ -5369,3 +5369,31 @@ footer > * {
     padding-bottom: 6px;
   }
 }
+
+
+/* MOBILE BRAND LOCKUP — separate SCENTLAB from its notebook subtitle */
+@media (max-width: 760px) {
+  .nav > .logo {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    font-size: clamp(14px, 4.2vw, 18px);
+    line-height: 1.2;
+    letter-spacing: 1.1px;
+    overflow-wrap: normal;
+  }
+
+  .nav > .logo small {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    margin-top: 5px;
+    font-size: clamp(6px, 1.7vw, 8px);
+    line-height: 1.55;
+    letter-spacing: .9px;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+}
