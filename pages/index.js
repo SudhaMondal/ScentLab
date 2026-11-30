@@ -1777,15 +1777,24 @@ export default function Home() {
           </section>
         </main>
 
-        <footer>
-          <a className="logo" href="#">
+        <footer className="site-footer">
+          <a className="logo" href="#" aria-label="ScentLab — The Perfumer's Notebook">
             ✿ SCENT<span>LAB</span>
             <small>THE PERFUMER'S NOTEBOOK</small>
           </a>
 
-          <p>A notebook of fragrant ideas, made with notes, pixels and imagination.</p>
-          <small>© SCENTLAB · 2026</small>
-          <small>Moonlight Sonata score: <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276" target="_blank" rel="noreferrer">Stewart Holmes / Mutopia Project</a> · CC BY-SA 2.5.</small>
+          <p className="footer-motto">
+            A little archive of fragrant ideas, composed with notes, pixels &amp; imagination.
+          </p>
+
+          <div className="footer-credits">
+            <small>© 2026 SCENTLAB</small>
+            <span className="footer-credit-divider" aria-hidden="true">✦</span>
+            <small>
+              Moonlight Sonata score by <a href="https://www.mutopiaproject.org/cgibin/piece-info.cgi?id=276" target="_blank" rel="noreferrer">Stewart Holmes · Mutopia Project</a>
+              <span className="footer-license">CC BY-SA 2.5</span>
+            </small>
+          </div>
         </footer>
 
         <nav className="hotbar">
