@@ -5397,3 +5397,72 @@ footer > * {
     overflow-wrap: anywhere;
   }
 }
+
+
+/* MAKERS' SOCIETY — curated three-piece emblem */
+.community-art {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: clamp(12px, 2.2vw, 24px);
+  isolation: isolate;
+  overflow: hidden;
+  background:
+    radial-gradient(ellipse at 50% 55%, rgba(255, 239, 213, .18), transparent 48%),
+    linear-gradient(145deg, #286e64 0%, #3b7569 48%, #51436f 100%);
+}
+.community-art > span {
+  display: grid;
+  place-items: center;
+  flex: 0 0 auto;
+  position: relative;
+  z-index: 1;
+  line-height: 1;
+  text-shadow: 0 7px 18px rgba(15, 28, 35, .22);
+  animation: maker-emblem-float 5s ease-in-out infinite;
+}
+.community-art .community-art-sparkle {
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(255, 231, 184, .7);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255, 239, 199, .22), rgba(255,255,255,.07));
+  color: #ffe3a3;
+  font-size: 29px;
+  animation-delay: -.8s;
+}
+.community-art .community-art-flacon {
+  width: 104px;
+  height: 128px;
+  border: 1px solid rgba(255, 239, 220, .72);
+  border-radius: 48% 48% 22px 22px;
+  background:
+    radial-gradient(ellipse at 50% 18%, rgba(255,255,255,.55), transparent 34%),
+    linear-gradient(145deg, rgba(255, 225, 232, .36), rgba(226, 211, 255, .18));
+  box-shadow: 0 14px 32px rgba(17, 32, 38, .2), inset 0 0 22px rgba(255,255,255,.12);
+  font-size: 61px;
+  animation-delay: -2.4s;
+}
+.community-art .community-art-bloom {
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(255, 215, 226, .7);
+  border-radius: 50%;
+  background: linear-gradient(145deg, rgba(255, 218, 229, .23), rgba(255,255,255,.07));
+  color: #ffd2e1;
+  font-size: 31px;
+  animation-delay: -1.6s;
+}
+@keyframes maker-emblem-float {
+  0%, 100% { transform: translateY(0) rotate(0); }
+  50% { transform: translateY(-7px) rotate(2deg); }
+}
+@media (max-width: 650px) {
+  .community-art { gap: clamp(10px, 4vw, 18px); }
+  .community-art .community-art-flacon { width: 82px; height: 104px; font-size: 49px; }
+  .community-art .community-art-sparkle,
+  .community-art .community-art-bloom { width: 43px; height: 43px; font-size: 24px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .community-art > span { animation: none; }
+}
