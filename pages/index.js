@@ -1729,7 +1729,28 @@ export default function Home() {
           <section className="community" id="community">
             <div className="community-art" aria-hidden="true">
               <span className="community-art-sparkle">✦</span>
-              <span className="community-art-flacon">🧴</span>
+              <span className="community-art-flacon" aria-hidden="true">
+                <svg className="community-perfume-bottle" viewBox="0 0 120 160" role="img" aria-label="Elegant glass perfume bottle">
+                  <defs>
+                    <linearGradient id="flaconGlass" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff9f1" stopOpacity=".94" /><stop offset=".38" stopColor="#f7d9df" stopOpacity=".72" /><stop offset="1" stopColor="#c7b8e8" stopOpacity=".9" /></linearGradient>
+                    <linearGradient id="flaconJuice" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stopColor="#f7d8a8" stopOpacity=".45" /><stop offset="1" stopColor="#c88b62" stopOpacity=".78" /></linearGradient>
+                    <linearGradient id="flaconGold" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stopColor="#fff0bd" /><stop offset=".5" stopColor="#c99b56" /><stop offset="1" stopColor="#f8df9c" /></linearGradient>
+                  </defs>
+                  <ellipse cx="60" cy="149" rx="34" ry="6" fill="#172c32" opacity=".2" />
+                  <rect x="47" y="13" width="26" height="12" rx="2.5" fill="#3c3545" />
+                  <rect x="44" y="23" width="32" height="7" rx="2" fill="url(#flaconGold)" />
+                  <path d="M49 30h22v12c0 5 5 9 11 14 7 6 10 13 10 23v47c0 9-7 16-16 16H44c-9 0-16-7-16-16V79c0-9 3-17 10-23 6-5 11-9 11-14V30Z" fill="url(#flaconGlass)" stroke="#fff8ef" strokeWidth="2.2" />
+                  <path d="M33 92h54v34c0 7-5 12-12 12H45c-7 0-12-5-12-12V92Z" fill="url(#flaconJuice)" opacity=".72" />
+                  <path d="M38 61c-4 5-6 11-6 18v48c0 7 5 12 12 12" fill="none" stroke="#fff" strokeWidth="3" strokeLinecap="round" opacity=".72" />
+                  <path d="M82 62c5 5 7 11 7 17v47c0 7-5 12-12 12" fill="none" stroke="#fff" strokeWidth="1.6" strokeLinecap="round" opacity=".45" />
+                  <rect x="37" y="79" width="46" height="43" rx="3" fill="#f8f0e7" stroke="#c6a77d" strokeWidth="1" />
+                  <path d="M43 87h34" stroke="#c4a477" strokeWidth="1" />
+                  <text x="60" y="99" textAnchor="middle" fontSize="7" letterSpacing="1.2" fill="#66536a" fontWeight="700">SCENTLAB</text>
+                  <text x="60" y="109" textAnchor="middle" fontSize="5.3" letterSpacing=".8" fill="#8d7184">EAU DE PARFUM</text>
+                  <path d="M51 115h18" stroke="#c4a477" strokeWidth=".8" />
+                  <path d="M45 45c4-4 8-6 15-6" fill="none" stroke="#fff" strokeWidth="2" strokeLinecap="round" opacity=".65" />
+                </svg>
+              </span>
               <span className="community-art-bloom">✿</span>
             </div>
 
