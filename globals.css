@@ -5432,16 +5432,21 @@ footer > * {
   animation-delay: -.8s;
 }
 .community-art .community-art-flacon {
-  width: 104px;
-  height: 128px;
-  border: 1px solid rgba(255, 239, 220, .72);
-  border-radius: 48% 48% 22px 22px;
-  background:
-    radial-gradient(ellipse at 50% 18%, rgba(255,255,255,.55), transparent 34%),
-    linear-gradient(145deg, rgba(255, 225, 232, .36), rgba(226, 211, 255, .18));
-  box-shadow: 0 14px 32px rgba(17, 32, 38, .2), inset 0 0 22px rgba(255,255,255,.12);
-  font-size: 61px;
+  width: 118px;
+  height: 148px;
+  border: 0;
+  border-radius: 0;
+  background: transparent;
+  box-shadow: none;
   animation-delay: -2.4s;
+}
+.community-perfume-bottle {
+  display: block;
+  width: 100%;
+  height: 100%;
+  overflow: visible;
+  filter: drop-shadow(0 10px 12px rgba(15, 28, 35, .24));
+}
 }
 .community-art .community-art-bloom {
   width: 54px;
@@ -5459,7 +5464,7 @@ footer > * {
 }
 @media (max-width: 650px) {
   .community-art { gap: clamp(10px, 4vw, 18px); }
-  .community-art .community-art-flacon { width: 82px; height: 104px; font-size: 49px; }
+  .community-art .community-art-flacon { width: 96px; height: 122px; }
   .community-art .community-art-sparkle,
   .community-art .community-art-bloom { width: 43px; height: 43px; font-size: 24px; }
 }
