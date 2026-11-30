@@ -1728,9 +1728,9 @@ export default function Home() {
 
           <section className="community" id="community">
             <div className="community-art" aria-hidden="true">
-              <span>✦</span>
-              <span>🧴</span>
-              <span>✿</span>
+              <span className="community-art-sparkle">✦</span>
+              <span className="community-art-flacon">🧴</span>
+              <span className="community-art-bloom">✿</span>
             </div>
 
             <div>
